@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <style>
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+.card {
+  width: 400px;
+  margin: 40px auto;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  background-color: #88dce2;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.field-group {
+  margin-bottom: 20px;
+}
+
+.field-label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.price-input-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.price-prefix {
+  margin-right: 5px;
+}
+
+.continue-btn {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none
+</style>
+ 
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <h1>Add Account</h1>
+        </div>
+        <div class="card-body">
+            <div class="selection-note">
+                You can only select one account at a time
+            </div><br>
+
+            <div class="platform-section">
+                <div class="platform-label">Platform</div>
+                <div class="platform-badge"><br>
+
+                    <select name="platform" id="select"><br>
+                        <option value="facebook">facebook</option>
+                        <option value="instagram">instagram</option>
+                        <option value="telegram">telegram</option>
+                        <option value="twitter">twitter</option>
+                    </select>
+                </div>
+            </div><br>
+        
+            <div class="field-group">
+                <div class="field-label">
+                    Name
+                </div>
+                <input type="text" id="accountName"  n>
+                <div class="input-hint">For e.g., 4 Years Facebook Account</div>
+            </div>
+
+
+            <div class="field-group">
+                <div class="field-label">
+                    Description
+                </div>
+                <textarea id="accountDesc" rows="2" ></textarea>
+            </div>
+
+            <div class="field-group">
+                <div class="field-label">
+                    Enter your price
+                    <span></span>
+                </div>
+                <div class="price-input-wrapper">
+                    <span class="price-prefix"></span>
+                    <input type="text" id="priceInput" value="">
+                </div>
+                
+            </div>
+
+            <button class="continue-btn" id="continueBtn">Continue</button>
+            
+            
+        </div>
+    </div>
+
+   
+</body>
+</html>
